@@ -1,0 +1,50 @@
+import numpy as np
+a1 = np.array([10, 20, 30, 40])
+print(a1)
+print(a1.dtype)
+#.......................................
+a2 = np.array([1.5, 2.5, 3.5, 4.5])
+print(a2)
+print(a2.dtype)
+#.......................................
+a3 = np.array([True, False, True, False])
+print(a3)
+print(a3.dtype)
+#.......................................
+a4 = np.array([10, 20, 30, 40])
+print(a4)
+print(a4.dtype)
+#.......................................
+a5 = np.array([2.5, 4.5, 6.5, 8.5])
+print(a5)
+print(a5.dtype)
+#.......................................
+a6 = np.array([True, False, True])
+print(a6)
+print(a6.dtype)
+#.......................................
+a7 = np.array([10, 20, 30])
+a8 = np.array([1.5, 2.5, 3.5])
+a9 = np.array([True, False, True])
+print(a7.dtype)
+print(a8.dtype)
+print(a9.dtype)
+#.......................................
+a10 = np.array([100, 200, 300, 400, 500])
+print(a10)
+print(a10.dtype)
+#.......................................
+a11 = np.array([2.25, 4.5, 6.75, 9.0])
+print(a11)
+print(a11.dtype)
+#.......................................
+a12 = np.array([10, 20, 30])
+a13 = np.array([1.5, 2.5, 3.5])
+a14 = np.array([True, False, True])
+print("Integer Array:", a12)
+print("Integer dtype:", a12.dtype)
+print("Float Array:", a13)
+print("Float dtype:", a13.dtype)
+print("Boolean Array:", a14)
+print("Boolean dtype:", a14.dtype)
+
