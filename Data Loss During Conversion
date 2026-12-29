@@ -1,0 +1,109 @@
+
+import numpy as np
+
+# Q1. Create floating-point array and convert it to int32
+a1 = np.array([10.5, 20.7, 30.9, 40.2, 50.8])
+a2 = a1.astype(np.int32)
+
+print("Q1 Original Array:", a1)
+print("Converted Array:", a2)
+
+
+# Q2. Display original and converted arrays
+print("\nQ2 Original Array:", a1)
+print("Converted Array:", a2)
+
+
+# Q3. Display dtype before and after conversion
+print("\nQ3 Original dtype:", a1.dtype)
+print("Converted dtype:", a2.dtype)
+
+
+# Q4. Create int32 array and convert it to float64
+a3 = np.array([10, 20, 30, 40, 50], dtype=np.int32)
+a4 = a3.astype(np.float64)
+
+print("\nQ4 Original Array:", a3)
+print("Converted Array:", a4)
+print("Original dtype:", a3.dtype)
+print("Converted dtype:", a4.dtype)
+
+
+# Q5. Convert float64 array to float32
+a5 = np.array([1.123456789, 2.987654321, 3.456789123],
+              dtype=np.float64)
+
+a6 = a5.astype(np.float32)
+
+print("\nQ5 Float64 Array:", a5)
+print("Float32 Array:", a6)
+print("Original dtype:", a5.dtype)
+print("Converted dtype:", a6.dtype)
+
+
+# Q6. Create integer array and convert it to float32
+a7 = np.array([10, 20, 30, 40, 50])
+a8 = a7.astype(np.float32)
+
+print("\nQ6 Integer Array:", a7)
+print("Float32 Array:", a8)
+print("Original dtype:", a7.dtype)
+print("Converted dtype:", a8.dtype)
+
+
+# Q7. Convert int64 array to int8 using astype()
+a9 = np.array([10, 20, 30, 40, 50], dtype=np.int64)
+
+a10 = a9.astype(np.int8)
+
+print("\nQ7 Int64 Array:", a9)
+print("Int8 Array:", a10)
+print("Original dtype:", a9.dtype)
+print("Converted dtype:", a10.dtype)
+
+
+# Q8. Demonstrate effect of converting decimal values to integer
+a11 = np.array([10.75, 20.50, 30.25, 40.90, 50.99])
+
+a12 = a11.astype(np.int32)
+
+print("\nQ8 Original Decimal Array:", a11)
+print("Converted Integer Array:", a12)
+
+# Decimal parts are removed during conversion.
+
+
+# Q9. Create two integer arrays and convert larger type to smaller type
+a13 = np.array([10, 20, 30, 40, 50], dtype=np.int32)
+a14 = np.array([10, 20, 30, 40, 50], dtype=np.int64)
+
+a15 = a14.astype(np.int32)
+
+print("\nQ9 Int32 Array:", a13)
+print("Int64 Array:", a14)
+print("Converted Int64 to Int32:", a15)
+
+print("Original dtype:", a14.dtype)
+print("Converted dtype:", a15.dtype)
+
+
+# Q10. Demonstrate two types of information loss
+
+# Type 1: Decimal information loss
+a16 = np.array([10.75, 20.50, 30.99])
+a17 = a16.astype(np.int32)
+
+print("\nQ10 Type 1: Decimal Loss")
+print("Original Array:", a16)
+print("Converted Array:", a17)
+
+# Type 2: Integer range overflow during conversion
+a18 = np.array([10, 127, 130, 255], dtype=np.int64)
+a19 = a18.astype(np.int8)
+
+print("\nQ10 Type 2: Integer Range Loss")
+print("Original Int64 Array:", a18)
+print("Converted Int8 Array:", a19)
+
+print("Original dtype:", a18.dtype)
+print("Converted dtype:", a19.dtype)
