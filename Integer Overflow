@@ -1,0 +1,110 @@
+
+import numpy as np
+
+# Q1. Create int8 array containing values close to maximum range
+a1 = np.array([120, 121, 125, 126, 127], dtype=np.int8)
+
+print("Q1 Int8 Array:", a1)
+print("Maximum:", np.iinfo(np.int8).max)
+
+
+# Q2. Create int8 array containing values close to minimum range
+a2 = np.array([-120, -121, -125, -126, -128], dtype=np.int8)
+
+print("\nQ2 Int8 Array:", a2)
+print("Minimum:", np.iinfo(np.int8).min)
+
+
+# Q3. Create int16 array containing values larger than int8 range
+a3 = np.array([128, 500, 1000, 2000, 30000], dtype=np.int16)
+
+print("\nQ3 Int16 Array:", a3)
+print("Dtype:", a3.dtype)
+
+
+# Q4. Display dtype and itemsize of int8 array
+a4 = np.array([10, 20, 30, 40, 50], dtype=np.int8)
+
+print("\nQ4 Array:", a4)
+print("Dtype:", a4.dtype)
+print("Itemsize:", a4.itemsize, "bytes")
+
+
+# Q5. Create int8 array and perform arithmetic near range boundary
+a5 = np.array([120, 125, 127], dtype=np.int8)
+
+result1 = a5 + 10
+
+print("\nQ5 Original Array:", a5)
+print("After Addition:", result1)
+print("Dtype:", result1.dtype)
+
+
+# Q6. Create int16 array and perform same arithmetic operation
+a6 = np.array([32000, 32500, 32760], dtype=np.int16)
+
+result2 = a6 + 1000
+
+print("\nQ6 Original Array:", a6)
+print("After Addition:", result2)
+print("Dtype:", result2.dtype)
+
+
+# Q7. Compare representable ranges of int8 and int16
+print("\nQ7 Int8 Range:")
+print("Minimum:", np.iinfo(np.int8).min)
+print("Maximum:", np.iinfo(np.int8).max)
+
+print("\nInt16 Range:")
+print("Minimum:", np.iinfo(np.int16).min)
+print("Maximum:", np.iinfo(np.int16).max)
+
+
+# Q8. Demonstrate why suitable integer dtype matters
+a7 = np.array([100, 120, 127], dtype=np.int8)
+a8 = np.array([100, 120, 127], dtype=np.int32)
+
+result3 = a7 + 10
+result4 = a8 + 10
+
+print("\nQ8 Int8 Result:", result3)
+print("Int8 dtype:", result3.dtype)
+
+print("Int32 Result:", result4)
+print("Int32 dtype:", result4.dtype)
+
+
+# Q9. Create int32 array and perform arithmetic with large values
+a9 = np.array([1000, 2000, 3000, 4000], dtype=np.int32)
+
+result5 = a9 + 50000
+
+print("\nQ9 Original Array:", a9)
+print("After Addition:", result5)
+print("Dtype:", result5.dtype)
+
+
+# Q10. Compare int8, int16 and int32
+a10 = np.array([10, 20, 30], dtype=np.int8)
+a11 = np.array([10, 20, 30], dtype=np.int16)
+a12 = np.array([10, 20, 30], dtype=np.int32)
+
+print("\nQ10 Integer Data Type Comparison")
+
+print("\nInt8:")
+print("Bits:", a10.itemsize * 8)
+print("Itemsize:", a10.itemsize, "bytes")
+print("Minimum:", np.iinfo(np.int8).min)
+print("Maximum:", np.iinfo(np.int8).max)
+
+print("\nInt16:")
+print("Bits:", a11.itemsize * 8)
+print("Itemsize:", a11.itemsize, "bytes")
+print("Minimum:", np.iinfo(np.int16).min)
+print("Maximum:", np.iinfo(np.int16).max)
+
+print("\nInt32:")
+print("Bits:", a12.itemsize * 8)
+print("Itemsize:", a12.itemsize, "bytes")
+print("Minimum:", np.iinfo(np.int32).min)
+print("Maximum:", np.iinfo(np.int32).max)
