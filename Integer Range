@@ -1,0 +1,102 @@
+
+import numpy as np
+
+# Q1. Create int8 array containing five integer values
+a1 = np.array([10, 20, 30, 40, 50], dtype=np.int8)
+
+print("Q1 Int8 Array:", a1)
+
+
+# Q2. Create int16 array containing five integer values
+a2 = np.array([100, 200, 300, 400, 500], dtype=np.int16)
+
+print("\nQ2 Int16 Array:", a2)
+
+
+# Q3. Create int32 array containing five integer values
+a3 = np.array([1000, 2000, 3000, 4000, 5000], dtype=np.int32)
+
+print("\nQ3 Int32 Array:", a3)
+
+
+# Q4. Create int64 array containing five integer values
+a4 = np.array([10000, 20000, 30000, 40000, 50000], dtype=np.int64)
+
+print("\nQ4 Int64 Array:", a4)
+
+
+# Q5. Display dtype and itemsize of all four arrays
+print("\nQ5 Int8 dtype:", a1.dtype)
+print("Int8 itemsize:", a1.itemsize, "bytes")
+
+print("Int16 dtype:", a2.dtype)
+print("Int16 itemsize:", a2.itemsize, "bytes")
+
+print("Int32 dtype:", a3.dtype)
+print("Int32 itemsize:", a3.itemsize, "bytes")
+
+print("Int64 dtype:", a4.dtype)
+print("Int64 itemsize:", a4.itemsize, "bytes")
+
+
+# Q6. Create int8 array containing minimum and maximum values
+a5 = np.array([-128, -127, 0, 126, 127], dtype=np.int8)
+
+print("\nQ6 Int8 Range Array:", a5)
+print("Minimum:", np.iinfo(np.int8).min)
+print("Maximum:", np.iinfo(np.int8).max)
+
+
+# Q7. Create uint8 array containing values from 0 to 255
+a6 = np.array([0, 50, 100, 150, 200, 255], dtype=np.uint8)
+
+print("\nQ7 UInt8 Array:", a6)
+
+
+# Q8. Display dtype and itemsize of uint8 array
+print("\nQ8 UInt8 dtype:", a6.dtype)
+print("UInt8 itemsize:", a6.itemsize, "bytes")
+
+
+# Q9. Compare storage requirements of int8 and int16
+a7 = np.array([10, 20, 30, 40, 50], dtype=np.int8)
+a8 = np.array([10, 20, 30, 40, 50], dtype=np.int16)
+
+print("\nQ9 Int8 Array:", a7)
+print("Int8 Memory:", a7.nbytes, "bytes")
+
+print("Int16 Array:", a8)
+print("Int16 Memory:", a8.nbytes, "bytes")
+
+
+# Q10. Demonstrate bits, range and memory requirements
+a9 = np.array([10, 20, 30], dtype=np.int8)
+a10 = np.array([10, 20, 30], dtype=np.int16)
+a11 = np.array([10, 20, 30], dtype=np.int32)
+a12 = np.array([10, 20, 30], dtype=np.int64)
+
+print("\nQ10 Integer Data Type Comparison")
+
+print("\nInt8:")
+print("Bits:", a9.itemsize * 8)
+print("Minimum:", np.iinfo(np.int8).min)
+print("Maximum:", np.iinfo(np.int8).max)
+print("Memory:", a9.nbytes, "bytes")
+
+print("\nInt16:")
+print("Bits:", a10.itemsize * 8)
+print("Minimum:", np.iinfo(np.int16).min)
+print("Maximum:", np.iinfo(np.int16).max)
+print("Memory:", a10.nbytes, "bytes")
+
+print("\nInt32:")
+print("Bits:", a11.itemsize * 8)
+print("Minimum:", np.iinfo(np.int32).min)
+print("Maximum:", np.iinfo(np.int32).max)
+print("Memory:", a11.nbytes, "bytes")
+
+print("\nInt64:")
+print("Bits:", a12.itemsize * 8)
+print("Minimum:", np.iinfo(np.int64).min)
+print("Maximum:", np.iinfo(np.int64).max)
+print("Memory:", a12.nbytes, "bytes")
