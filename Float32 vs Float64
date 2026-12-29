@@ -1,0 +1,97 @@
+
+import numpy as np
+
+# Q1. Create float32 array containing five decimal values
+a1 = np.array([1.5, 2.5, 3.5, 4.5, 5.5], dtype=np.float32)
+
+print("Q1 Float32 Array:", a1)
+
+
+# Q2. Create float64 array containing same five decimal values
+a2 = np.array([1.5, 2.5, 3.5, 4.5, 5.5], dtype=np.float64)
+
+print("\nQ2 Float64 Array:", a2)
+
+
+# Q3. Display dtype of both arrays
+print("\nQ3 Float32 dtype:", a1.dtype)
+print("Float64 dtype:", a2.dtype)
+
+
+# Q4. Display itemsize of both arrays
+print("\nQ4 Float32 itemsize:", a1.itemsize, "bytes")
+print("Float64 itemsize:", a2.itemsize, "bytes")
+
+
+# Q5. Create float32 array containing 10 elements and display nbytes
+a3 = np.array(
+    [1.1, 2.2, 3.3, 4.4, 5.5,
+     6.6, 7.7, 8.8, 9.9, 10.1],
+    dtype=np.float32
+)
+
+print("\nQ5 Float32 Array:", a3)
+print("Nbytes:", a3.nbytes, "bytes")
+
+
+# Q6. Create float64 array containing 10 elements and display nbytes
+a4 = np.array(
+    [1.1, 2.2, 3.3, 4.4, 5.5,
+     6.6, 7.7, 8.8, 9.9, 10.1],
+    dtype=np.float64
+)
+
+print("\nQ6 Float64 Array:", a4)
+print("Nbytes:", a4.nbytes, "bytes")
+
+
+# Q7. Create two arrays with 100 elements and compare memory
+a5 = np.arange(1, 101, dtype=np.float32)
+a6 = np.arange(1, 101, dtype=np.float64)
+
+print("\nQ7 Float32 Memory:", a5.nbytes, "bytes")
+print("Float64 Memory:", a6.nbytes, "bytes")
+
+
+# Q8. Convert float32 array into float64
+a7 = np.array([1.5, 2.5, 3.5, 4.5], dtype=np.float32)
+
+a8 = a7.astype(np.float64)
+
+print("\nQ8 Before Conversion:", a7.dtype)
+print("After Conversion:", a8.dtype)
+
+
+# Q9. Convert float64 array into float32
+a9 = np.array([1.5, 2.5, 3.5, 4.5], dtype=np.float64)
+
+a10 = a9.astype(np.float32)
+
+print("\nQ9 Before Conversion:", a9.dtype)
+print("After Conversion:", a10.dtype)
+
+
+# Q10. Compare float32 and float64 precision and memory
+a11 = np.array(
+    [1.123456789, 2.987654321, 3.456789123],
+    dtype=np.float32
+)
+
+a12 = np.array(
+    [1.123456789, 2.987654321, 3.456789123],
+    dtype=np.float64
+)
+
+print("\nQ10 Float32 Array:", a11)
+print("Float32 dtype:", a11.dtype)
+print("Float32 itemsize:", a11.itemsize, "bytes")
+print("Float32 nbytes:", a11.nbytes, "bytes")
+
+print("\nFloat64 Array:", a12)
+print("Float64 dtype:", a12.dtype)
+print("Float64 itemsize:", a12.itemsize, "bytes")
+print("Float64 nbytes:", a12.nbytes, "bytes")
+
+print("\nNumerical Precision:")
+print("Float32:", a11[0])
+print("Float64:", a12[0])
