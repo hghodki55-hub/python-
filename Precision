@@ -1,0 +1,84 @@
+
+import numpy as np
+
+# Q1. Create NumPy array containing five decimal values
+a1 = np.array([1.5, 2.5, 3.5, 4.5, 5.5])
+
+print("Q1 Array:", a1)
+
+
+# Q2. Create array using float32
+a2 = np.array([1.5, 2.5, 3.5, 4.5, 5.5], dtype=np.float32)
+
+print("\nQ2 Array:", a2)
+print("Dtype:", a2.dtype)
+
+
+# Q3. Create array using float64
+a3 = np.array([1.5, 2.5, 3.5, 4.5, 5.5], dtype=np.float64)
+
+print("\nQ3 Array:", a3)
+print("Dtype:", a3.dtype)
+
+
+# Q4. Compare float32 and float64 arrays
+a4 = np.array([1.25, 2.50, 3.75, 4.25], dtype=np.float32)
+a5 = np.array([1.25, 2.50, 3.75, 4.25], dtype=np.float64)
+
+print("\nQ4 Float32 Array:", a4)
+print("Float64 Array:", a5)
+
+
+# Q5. Display dtype of floating-point array
+a6 = np.array([10.5, 20.5, 30.5, 40.5])
+
+print("\nQ5 Array:", a6)
+print("Dtype:", a6.dtype)
+
+
+# Q6. Compare float32 and float64 precision
+a7 = np.array([1.123456789, 2.987654321, 3.456789123], dtype=np.float32)
+a8 = np.array([1.123456789, 2.987654321, 3.456789123], dtype=np.float64)
+
+print("\nQ6 Float32 Array:", a7)
+print("Float32 dtype:", a7.dtype)
+
+print("Float64 Array:", a8)
+print("Float64 dtype:", a8.dtype)
+
+
+# Q7. Create float32 array and display dtype and itemsize
+a9 = np.array([1.5, 2.5, 3.5, 4.5], dtype=np.float32)
+
+print("\nQ7 Array:", a9)
+print("Dtype:", a9.dtype)
+print("Itemsize:", a9.itemsize, "bytes")
+
+
+# Q8. Create float64 array and display dtype and itemsize
+a10 = np.array([1.5, 2.5, 3.5, 4.5], dtype=np.float64)
+
+print("\nQ8 Array:", a10)
+print("Dtype:", a10.dtype)
+print("Itemsize:", a10.itemsize, "bytes")
+
+# Q9. Compare memory requirements of float32 and float64
+a11 = np.array([10.5, 20.5, 30.5, 40.5], dtype=np.float32)
+a12 = np.array([10.5, 20.5, 30.5, 40.5], dtype=np.float64)
+
+print("\nQ9 Float32 Array:", a11)
+print("Float32 Memory:", a11.nbytes, "bytes")
+print("Float64 Array:", a12)
+print("Float64 Memory:", a12.nbytes, "bytes")
+
+# Q10. Demonstrate precision and memory usage
+a13 = np.array([1.123456789, 2.987654321, 3.456789123], dtype=np.float32)
+a14 = np.array([1.123456789, 2.987654321, 3.456789123], dtype=np.float64)
+print("\nQ10 Float32 Array:", a13)
+print("Float32 dtype:", a13.dtype)
+print("Float32 Itemsize:", a13.itemsize, "bytes")
+print("Float32 Memory:", a13.nbytes, "bytes")
+print("\nFloat64 Array:", a14)
+print("Float64 dtype:", a14.dtype)
+print("Float64 Itemsize:", a14.itemsize, "bytes")
+print("Float64 Memory:", a14.nbytes, "bytes")
