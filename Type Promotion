@@ -1,0 +1,49 @@
+import numpy as np
+a1 = np.array([10, 20, 30, 40.5])
+print(a1)
+print(a1.dtype)
+#..............................
+a2 = np.array([10, 20, 30.5, 40])
+print(a2)
+print(a2.dtype)
+#..............................
+a3 = np.array([1, 2, 3.75, 4])
+print(a3)
+print(a3.dtype)
+#..............................
+a4 = np.array([100, 200, 5.5])
+print(a4)
+print(a4.dtype)
+#..............................
+a5 = np.array([10.0, 20, 30, 40.5])
+print(a5)
+print(a5.dtype)
+#..............................
+a6 = np.array([1, 2.5, 3, 4.5])
+print(a6)
+print(a6.dtype)
+#..............................
+a7 = np.array([10, 20, 30])
+a8 = np.array([1.5, 2.5, 3.5])
+print("Integer Array:", a7)
+print("Integer dtype:", a7.dtype)
+print("Float Array:", a8)
+print("Float dtype:", a8.dtype)
+#..............................
+a9 = np.array([10, 20, 30.5, 40])
+print(a9)
+print(a9.dtype)
+#..............................
+a10 = np.array([5, 10, 15.25, 20])
+print(a10)
+print(a10.dtype)
+#..............................
+a11 = np.array([10, 20, 30.5])
+a12 = np.array([1.5, 2, 3, 4.5])
+a13 = np.array([100, 200, 300.75, 400])
+print("Array 1:", a11)
+print("Dtype 1:", a11.dtype)
+print("Array 2:", a12)
+print("Dtype 2:", a12.dtype)
+print("Array 3:", a13)
+print("Dtype 3:", a13.dtype)
