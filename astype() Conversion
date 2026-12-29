@@ -1,0 +1,81 @@
+
+import numpy as np
+
+# Q1. Convert integer array into float32
+a1 = np.array([10, 20, 30, 40, 50])
+a2 = a1.astype(np.float32)
+print("Q1 Original Array:", a1)
+print("Original dtype:", a1.dtype)
+print("Converted Array:", a2)
+print("Converted dtype:", a2.dtype)
+
+# Q2. Convert integer array into float64
+a1 = np.array([100, 200, 300, 400])
+a2 = a1.astype(np.float64)
+print("\nQ2 Original Array:", a1)
+print("Original dtype:", a1.dtype)
+print("Converted Array:", a2)
+print("Converted dtype:", a2.dtype)
+
+# Q3. Convert float array into int32
+a1 = np.array([10.5, 20.5, 30.5, 40.5])
+a2 = a1.astype(np.int32)
+print("\nQ3 Original Array:", a1)
+print("Converted Array:", a2)
+
+# Q4. Convert float array into int64
+a1 = np.array([5.8, 10.4, 15.9, 20.2])
+a2 = a1.astype(np.int64)
+print("\nQ4 Original Values:", a1)
+print("Converted Values:", a2)
+
+# Q5. Convert int32 into float32
+a1 = np.array([10, 20, 30, 40], dtype=np.int32)
+a2 = a1.astype(np.float32)
+print("\nQ5 Original dtype:", a1.dtype)
+print("Converted dtype:", a2.dtype)
+
+# Q6. Convert float64 into float32
+a1 = np.array([1.25, 2.50, 3.75, 4.25], dtype=np.float64)
+a2 = a1.astype(np.float32)
+print("\nQ6 Original Array:", a1)
+print("Original dtype:", a1.dtype)
+print("Converted Array:", a2)
+print("Converted dtype:", a2.dtype)
+
+# Q7. Verify original array dtype after conversion
+a1 = np.array([10, 20, 30])
+a2 = a1.astype(np.float32)
+print("\nQ7 Original Array:", a1)
+print("Original dtype:", a1.dtype)
+print("Converted Array:", a2)
+print("Converted dtype:", a2.dtype)
+
+# Q8. Convert float array into int32
+a1 = np.array([7.8, 9.6, 12.4, 15.9])
+a2 = a1.astype(np.int32)
+print("\nQ8 Original Array:", a1)
+print("Converted Array:", a2)
+
+# Q9. Perform multiple conversions in sequence
+a1 = np.array([10, 20, 30, 40])
+print("\nQ9 Original Array:", a1)
+print("Original dtype:", a1.dtype)
+a2 = a1.astype(np.float32)
+print("Float32 Array:", a2)
+print("Float32 dtype:", a2.dtype)
+a3 = a2.astype(np.float64)
+print("Float64 Array:", a3)
+print("Float64 dtype:", a3.dtype)
+a4 = a3.astype(np.int32)
+print("Int32 Array:", a4)
+print("Int32 dtype:", a4.dtype)
+
+# Q10. Convert float array into int32
+a1 = np.array([10.75, 20.50, 30.25, 40.90])
+a2 = a1.astype(np.int32)
+print("\nQ10 Original Array:", a1)
+print("Original dtype:", a1.dtype)
+print("Converted Array:", a2)
+print("Converted dtype:", a2.dtype)
+
