@@ -1,0 +1,107 @@
+
+import numpy as np
+
+# Q1. Create NumPy array containing 10 int8 elements
+a1 = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9, 10], dtype=np.int8)
+
+print("Q1 Int8 Array:", a1)
+print("Nbytes:", a1.nbytes, "bytes")
+
+
+# Q2. Create NumPy array containing 10 int32 elements
+a2 = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9, 10], dtype=np.int32)
+
+print("\nQ2 Int32 Array:", a2)
+print("Nbytes:", a2.nbytes, "bytes")
+
+
+# Q3. Create NumPy array containing 10 int64 elements
+a3 = np.array([1, 2, 3, 4, 5, 6, 7, 8, 9, 10], dtype=np.int64)
+
+print("\nQ3 Int64 Array:", a3)
+print("Nbytes:", a3.nbytes, "bytes")
+
+
+# Q4. Create NumPy array containing 20 float32 elements
+a4 = np.arange(1, 21, dtype=np.float32)
+
+print("\nQ4 Float32 Array:", a4)
+print("Nbytes:", a4.nbytes, "bytes")
+
+
+# Q5. Create NumPy array containing 20 float64 elements
+a5 = np.arange(1, 21, dtype=np.float64)
+
+print("\nQ5 Float64 Array:", a5)
+print("Nbytes:", a5.nbytes, "bytes")
+
+
+# Q6. Display size, itemsize and nbytes
+a6 = np.array([10, 20, 30, 40, 50], dtype=np.int32)
+
+print("\nQ6 Array:", a6)
+print("Size:", a6.size)
+print("Itemsize:", a6.itemsize, "bytes")
+print("Nbytes:", a6.nbytes, "bytes")
+
+
+# Q7. Create two arrays with same elements but different dtypes
+a7 = np.array([10, 20, 30, 40, 50], dtype=np.int8)
+a8 = np.array([10, 20, 30, 40, 50], dtype=np.int64)
+
+print("\nQ7 Int8 Array:", a7)
+print("Int8 Nbytes:", a7.nbytes, "bytes")
+
+print("Int64 Array:", a8)
+print("Int64 Nbytes:", a8.nbytes, "bytes")
+
+
+# Q8. Create int32 array containing 50 elements
+a9 = np.arange(1, 51, dtype=np.int32)
+
+print("\nQ8 Int32 Array:", a9)
+print("Total Elements:", a9.size)
+print("Total Memory:", a9.nbytes, "bytes")
+
+
+# Q9. Create float64 array containing 100 elements
+a10 = np.arange(1, 101, dtype=np.float64)
+
+print("\nQ9 Float64 Array:", a10)
+print("Total Elements:", a10.size)
+print("Total Memory:", a10.nbytes, "bytes")
+
+
+# Q10. Compare size, itemsize and nbytes of different dtypes
+a11 = np.arange(1, 11, dtype=np.int8)
+a12 = np.arange(1, 11, dtype=np.int32)
+a13 = np.arange(1, 11, dtype=np.int64)
+a14 = np.arange(1, 11, dtype=np.float32)
+a15 = np.arange(1, 11, dtype=np.float64)
+
+print("\nQ10 Data Type Comparison")
+
+print("\nInt8:")
+print("Size:", a11.size)
+print("Itemsize:", a11.itemsize, "bytes")
+print("Nbytes:", a11.nbytes, "bytes")
+
+print("\nInt32:")
+print("Size:", a12.size)
+print("Itemsize:", a12.itemsize, "bytes")
+print("Nbytes:", a12.nbytes, "bytes")
+
+print("\nInt64:")
+print("Size:", a13.size)
+print("Itemsize:", a13.itemsize, "bytes")
+print("Nbytes:", a13.nbytes, "bytes")
+
+print("\nFloat32:")
+print("Size:", a14.size)
+print("Itemsize:", a14.itemsize, "bytes")
+print("Nbytes:", a14.nbytes, "bytes")
+
+print("\nFloat64:")
+print("Size:", a15.size)
+print("Itemsize:", a15.itemsize, "bytes")
+print("Nbytes:", a15.nbytes, "bytes")
