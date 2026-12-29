@@ -1,0 +1,89 @@
+
+import numpy as np
+
+# Q1. Create int8 array and display its itemsize
+a1 = np.array([10, 20, 30, 40, 50], dtype=np.int8)
+
+print("Q1 Int8 Array:", a1)
+print("Itemsize:", a1.itemsize, "bytes")
+
+
+# Q2. Create int16 array and display its itemsize
+a2 = np.array([10, 20, 30, 40, 50], dtype=np.int16)
+
+print("\nQ2 Int16 Array:", a2)
+print("Itemsize:", a2.itemsize, "bytes")
+
+
+# Q3. Create int32 array and display its itemsize
+a3 = np.array([10, 20, 30, 40, 50], dtype=np.int32)
+
+print("\nQ3 Int32 Array:", a3)
+print("Itemsize:", a3.itemsize, "bytes")
+
+
+# Q4. Create int64 array and display its itemsize
+a4 = np.array([10, 20, 30, 40, 50], dtype=np.int64)
+
+print("\nQ4 Int64 Array:", a4)
+print("Itemsize:", a4.itemsize, "bytes")
+
+
+# Q5. Create float32 array and display its itemsize
+a5 = np.array([1.5, 2.5, 3.5, 4.5, 5.5], dtype=np.float32)
+
+print("\nQ5 Float32 Array:", a5)
+print("Itemsize:", a5.itemsize, "bytes")
+
+
+# Q6. Create float64 array and display its itemsize
+a6 = np.array([1.5, 2.5, 3.5, 4.5, 5.5], dtype=np.float64)
+
+print("\nQ6 Float64 Array:", a6)
+print("Itemsize:", a6.itemsize, "bytes")
+
+
+# Q7. Create four arrays using different numerical dtypes
+a7 = np.array([10, 20, 30], dtype=np.int8)
+a8 = np.array([10, 20, 30], dtype=np.int16)
+a9 = np.array([10, 20, 30], dtype=np.int32)
+a10 = np.array([10, 20, 30], dtype=np.int64)
+
+print("\nQ7 Itemsize Comparison")
+
+print("Int8 Itemsize:", a7.itemsize, "bytes")
+print("Int16 Itemsize:", a8.itemsize, "bytes")
+print("Int32 Itemsize:", a9.itemsize, "bytes")
+print("Int64 Itemsize:", a10.itemsize, "bytes")
+
+
+# Q8. Create two arrays with same elements but different dtypes
+a11 = np.array([10, 20, 30, 40, 50], dtype=np.int8)
+a12 = np.array([10, 20, 30, 40, 50], dtype=np.int64)
+
+print("\nQ8 First Array:", a11)
+print("First Array Itemsize:", a11.itemsize, "bytes")
+
+print("Second Array:", a12)
+print("Second Array Itemsize:", a12.itemsize, "bytes")
+
+
+# Q9. Print dtype, itemsize and size
+a13 = np.array([10, 20, 30, 40, 50], dtype=np.int32)
+
+print("\nQ9 Array:", a13)
+print("Dtype:", a13.dtype)
+print("Itemsize:", a13.itemsize, "bytes")
+print("Size:", a13.size)
+
+
+# Q10. Demonstrate itemsize and total array memory
+a14 = np.array([10, 20, 30, 40, 50], dtype=np.int8)
+
+print("\nQ10 Array:", a14)
+print("Dtype:", a14.dtype)
+print("Number of Elements:", a14.size)
+print("Itemsize:", a14.itemsize, "bytes")
+print("Total Memory:", a14.nbytes, "bytes")
+
+# Total Memory = Itemsize * Number of Elements
