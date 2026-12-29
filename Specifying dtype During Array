@@ -1,0 +1,47 @@
+import numpy as np
+a1 = np.array([10, 20, 30, 40, 50], dtype=np.float32)
+print(a1)
+print(a1.dtype)
+#..............................
+a2 = np.array([5, 10, 15, 20], dtype=np.int32)
+print(a2)
+print(a2.dtype)
+#..............................
+a3 = np.array([1, 2, 3], dtype=np.float64)
+print(a3)
+print(a3.dtype)
+#..............................
+a4 = np.zeros((2, 3), dtype=np.int32)
+print(a4)
+print(a4.dtype)
+#..............................
+a5 = np.ones(5, dtype=np.float32)
+print(a5)
+print(a5.dtype)
+#..............................
+a6 = np.array([True, False, True, False], dtype=np.bool_)
+print(a6)
+print(a6.dtype)
+#..............................
+a7 = np.array([100, 200, 300], dtype=np.int64)
+print(a7)
+print(a7.dtype)
+#..............................
+a8 = np.ones((2, 2), dtype=np.int32)
+print(a8)
+print(a8.dtype)
+#..............................
+a9 = np.array([2.5, 5.5, 7.5, 10.5], dtype=np.float64)
+print(a9)
+print(a9.dtype)
+#..............................
+a10 = np.array([10, 20, 30], dtype=np.int32)
+a11 = np.array([10, 20, 30], dtype=np.float32)
+a12 = np.array([10, 20, 30], dtype=np.float64)
+print(a10)
+print(a10.dtype)
+print(a11)
+print(a11.dtype)
+print(a12)
+print(a12.dtype)
+
