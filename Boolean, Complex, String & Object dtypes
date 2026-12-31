@@ -1,0 +1,97 @@
+import numpy as np
+
+# Question 1: Boolean Array
+arr1 = np.array([True, False, True, True, False], dtype=np.bool_)
+print("Question 1")
+print("Array:", arr1)
+print("Data Type:", arr1.dtype)
+
+
+# Question 2: Boolean Array
+arr2 = np.array([True, False, True, True, False], dtype=bool)
+print("\nQuestion 2")
+print("Array:", arr2)
+print("Data Type:", arr2.dtype)
+
+
+# Question 3: Complex Array
+arr3 = np.array([2+3j, 4+6j, 5+7j])
+print("\nQuestion 3")
+print("Array:", arr3)
+print("Data Type:", arr3.dtype)
+
+
+# Question 4: Complex Numbers
+arr4 = np.array([2+3j, 4+6j, 8+10j], dtype=np.complex128)
+print("\nQuestion 4")
+print("Array:", arr4)
+print("Data Type:", arr4.dtype)
+
+
+# Question 5: String Array
+arr5 = np.array(["Python", "Java", "C++", "HTML", "SQL"])
+print("\nQuestion 5")
+print("Array:", arr5)
+print("Data Type:", arr5.dtype)
+
+
+# Question 6: NumPy String Array
+arr6 = np.array(["Python", "NumPy", "Pandas"], dtype=np.str_)
+print("\nQuestion 6")
+print("Array:", arr6)
+print("Data Type:", arr6.dtype)
+
+
+# Question 7: Object Array
+arr7 = np.array([10, "Python", 3.14, True], dtype=object)
+print("\nQuestion 7")
+print("Array:", arr7)
+print("Data Type:", arr7.dtype)
+
+
+# Question 8: Object Array
+arr8 = np.array([100, "Hello", False], dtype=object)
+print("\nQuestion 8")
+print("Array:", arr8)
+print("Data Type:", arr8.dtype)
+
+
+# Question 9: Boolean and Complex Arrays
+arr9 = np.array([True, False, True], dtype=np.bool_)
+arr10 = np.array([2+3j, 4+5j, 6+7j], dtype=np.complex64)
+
+print("\nQuestion 9")
+print("Boolean Array:", arr9)
+print("Boolean Data Type:", arr9.dtype)
+
+print("Complex Array:", arr10)
+print("Complex Data Type:", arr10.dtype)
+
+
+# Question 10: Four Different Arrays
+
+# Boolean data
+a = np.array([True, False, True], dtype=np.bool_)
+
+# Complex data
+b = np.array([2+3j, 4+5j, 6+7j], dtype=np.complex64)
+
+# String data
+c = np.array(["Python", "NumPy", "Pandas"], dtype=np.str_)
+
+# Object data
+d = np.array([10, "Hello", 3.14, True], dtype=object)
+
+print("\nQuestion 10")
+
+print("Boolean Array:", a)
+print("Data Type:", a.dtype)
+
+print("Complex Array:", b)
+print("Data Type:", b.dtype)
+
+print("String Array:", c)
+print("Data Type:", c.dtype)
+
+print("Object Array:", d)
+print("Data Type:", d.dtype)
