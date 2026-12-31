@@ -1,0 +1,88 @@
+import numpy as np
+
+# Question 1
+arr1 = np.array([10, 20, 30, 40, 50])
+print("Question 1")
+print("Array:", arr1)
+print("Data Type:", arr1.dtype)
+
+
+# Question 2
+arr2 = np.array([1.5, 2.5, 3.5, 4.5])
+print("\nQuestion 2")
+print("Array:", arr2)
+print("Data Type:", arr2.dtype)
+
+
+# Question 3
+arr3 = np.array([True, False, True, False])
+print("\nQuestion 3")
+print("Array:", arr3)
+print("Data Type:", arr3.dtype)
+
+
+# Question 4
+arr4 = np.array([10, 20, 30, 40])
+arr5 = np.array([10.5, 20.5, 30.5, 40.5])
+
+print("\nQuestion 4")
+print("Integer Array:", arr4)
+print("Integer Data Type:", arr4.dtype)
+print("Float Array:", arr5)
+print("Float Data Type:", arr5.dtype)
+
+
+# Question 5
+arr6 = np.array([100, 200, 300, 400])
+
+print("\nQuestion 5")
+print("Array:", arr6)
+print("Data Type:", arr6.dtype)
+
+
+# Question 6
+arr7 = np.array([10.5, 20.5, 30.5, 40.5])
+
+print("\nQuestion 6")
+print("Array:", arr7)
+print("Data Type:", arr7.dtype)
+
+
+# Question 7
+integer_array = np.array([10, 20, 30])
+float_array = np.array([1.5, 2.5, 3.5])
+boolean_array = np.array([True, False, True])
+
+print("\nQuestion 7")
+print("Integer Data Type:", integer_array.dtype)
+print("Float Data Type:", float_array.dtype)
+print("Boolean Data Type:", boolean_array.dtype)
+
+
+# Question 8
+arr8 = np.array([25, 50, 75, 100])
+
+print("\nQuestion 8")
+print("Array:", arr8)
+print("Data Type:", arr8.dtype)
+
+
+# Question 9
+arr9 = np.array([10, 20, 30, 40])
+arr10 = np.array([10.0, 20.0, 30.0, 40.0])
+
+print("\nQuestion 9")
+print("Integer Array:", arr9)
+print("Integer Data Type:", arr9.dtype)
+print("Decimal Array:", arr10)
+print("Decimal Data Type:", arr10.dtype)
+
+
+# Question 10
+arr11 = np.array([10, 20, 30, 40, 50])
+
+print("\nQuestion 10")
+print("Array:", arr11)
+print("Data Type:", arr11.dtype)
+
+# dtype tells us the type of elements stored in the NumPy array.
