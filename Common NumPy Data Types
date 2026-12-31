@@ -1,0 +1,92 @@
+import numpy as np
+
+# Question 1: int8 (8-bit integer)
+arr1 = np.array([10, 20, 30, 40, 50], dtype=np.int8)
+print("Question 1")
+print("Array:", arr1)
+print("Data Type:", arr1.dtype)
+
+
+# Question 2: int32 (32-bit integer)
+arr2 = np.array([100, 200, 300, 400], dtype=np.int32)
+print("\nQuestion 2")
+print("Array:", arr2)
+print("Data Type:", arr2.dtype)
+
+
+# Question 3: int64 (64-bit integer)
+arr3 = np.array([10, 20, 30, 40, 50], dtype=np.int64)
+print("\nQuestion 3")
+print("Array:", arr3)
+print("Data Type:", arr3.dtype)
+
+
+# Question 4: uint8 (Unsigned 8-bit integer)
+arr4 = np.array([0, 50, 100, 150, 255], dtype=np.uint8)
+print("\nQuestion 4")
+print("Array:", arr4)
+print("Data Type:", arr4.dtype)
+
+
+# Question 5: float32 and float64
+arr5 = np.array([1.5, 2.5, 3.5, 4.5], dtype=np.float32)
+arr6 = np.array([1.5, 2.5, 3.5, 4.5], dtype=np.float64)
+
+print("\nQuestion 5")
+print("Float32 Array:", arr5)
+print("Float32 Data Type:", arr5.dtype)
+print("Float64 Array:", arr6)
+print("Float64 Data Type:", arr6.dtype)
+
+
+# Question 6: Boolean data type
+arr7 = np.array([True, False, True, True, False], dtype=np.bool_)
+print("\nQuestion 6")
+print("Array:", arr7)
+print("Data Type:", arr7.dtype)
+
+
+# Question 7: Complex data type
+arr8 = np.array([1+2j, 3+4j, 5+6j], dtype=np.complex64)
+print("\nQuestion 7")
+print("Array:", arr8)
+print("Data Type:", arr8.dtype)
+
+
+# Question 8: String data type
+arr9 = np.array(["Python", "NumPy", "Pandas"], dtype=np.str_)
+print("\nQuestion 8")
+print("Array:", arr9)
+print("Data Type:", arr9.dtype)
+
+
+# Question 9: Object data type
+arr10 = np.array([10, "Python", 3.14, True], dtype=object)
+print("\nQuestion 9")
+print("Array:", arr10)
+print("Data Type:", arr10.dtype)
+
+
+# Question 10: Different NumPy data types
+
+a = np.array([10, 20, 30], dtype=np.int32)       # 32-bit integers
+b = np.array([100, 200, 300], dtype=np.int64)    # 64-bit integers
+c = np.array([0, 100, 255], dtype=np.uint8)      # Unsigned integers
+d = np.array([1.5, 2.5, 3.5], dtype=np.float32)  # 32-bit floating-point
+e = np.array([1.5, 2.5, 3.5], dtype=np.float64)  # 64-bit floating-point
+f = np.array([True, False, True], dtype=np.bool_) # Boolean values
+g = np.array([1+2j, 3+4j], dtype=np.complex64)   # Complex numbers
+h = np.array(["Python", "NumPy"], dtype=np.str_) # String values
+i = np.array([10, "Hello", 3.14], dtype=object)  # Mixed data types
+
+print("\nQuestion 10")
+
+print("Int32 Array:", a, "| Data Type:", a.dtype)
+print("Int64 Array:", b, "| Data Type:", b.dtype)
+print("Uint8 Array:", c, "| Data Type:", c.dtype)
+print("Float32 Array:", d, "| Data Type:", d.dtype)
+print("Float64 Array:", e, "| Data Type:", e.dtype)
+print("Boolean Array:", f, "| Data Type:", f.dtype)
+print("Complex64 Array:", g, "| Data Type:", g.dtype)
+print("String Array:", h, "| Data Type:", h.dtype)
+print("Object Array:", i, "| Data Type:", i.dtype)
