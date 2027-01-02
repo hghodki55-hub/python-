@@ -1,0 +1,54 @@
+import numpy as np
+
+# Question 1: First element using positive indexing
+arr1 = np.array([10, 20, 30, 40, 50])
+print("Question 1:", arr1[0])
+
+
+# Question 2: Third element using positive indexing
+arr2 = np.array([15, 25, 35, 45, 55])
+print("Question 2:", arr2[2])
+
+
+# Question 3: Last element using negative indexing
+arr3 = np.array([100, 200, 300, 400, 500])
+print("Question 3:", arr3[-1])
+
+
+# Question 4: Display 40 using positive and negative indexing
+arr4 = np.array([10, 20, 30, 40, 50])
+print("Question 4:")
+print("Positive Indexing:", arr4[3])
+print("Negative Indexing:", arr4[-2])
+
+
+# Question 5: First and last student marks
+arr5 = np.array([75, 80, 85, 90, 95, 88])
+print("Question 5:")
+print("First Mark:", arr5[0])
+print("Last Mark:", arr5[-1])
+
+
+# Question 6: Second-last daily temperature
+arr6 = np.array([25, 27, 29, 30, 28, 26, 24])
+print("Question 6:", arr6[-2])
+
+
+# Question 7: First, third and last elements
+arr7 = np.array([50, 60, 70, 80, 90])
+print("Question 7:")
+print("First Element:", arr7[0])
+print("Third Element:", arr7[2])
+print("Last Element:", arr7[-1])
+
+
+# Question 8: First and last product prices
+arr8 = np.array([100, 200, 300, 400, 500])
+print("Question 8:")
+print("First Price:", arr8[0])
+print("Last Price:", arr8[-1])
+
+
+# Question 9: Third element from the end
+arr9 = np.array([10, 20, 30, 40, 50, 60, 70, 80])
+print("Question 9:", arr9[-3])
