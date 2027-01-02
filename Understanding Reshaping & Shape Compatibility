@@ -1,0 +1,73 @@
+import numpy as np
+
+# Question 1: Reshape 12 values into (3, 4)
+arr1 = np.arange(1, 13)
+print("Question 1")
+print(arr1.reshape(3, 4))
+
+
+# Question 2: Reshape 20 values into (4, 5)
+arr2 = np.arange(1, 21)
+print("\nQuestion 2")
+print(arr2.reshape(4, 5))
+
+
+# Question 3: Reshape 12 values into (2, 6)
+arr3 = np.arange(1, 13)
+print("\nQuestion 3")
+print(arr3.reshape(2, 6))
+
+
+# Question 4: Reshape 12 values into (4, 3)
+arr4 = np.arange(1, 13)
+print("\nQuestion 4")
+print(arr4.reshape(4, 3))
+
+
+# Question 5: Reshape 20 values into (5, 4)
+arr5 = np.arange(1, 21)
+print("\nQuestion 5")
+print(arr5.reshape(5, 4))
+
+
+# Question 6: Attempt to reshape 12 values into (5, 3)
+arr6 = np.arange(1, 13)
+print("\nQuestion 6")
+
+try:
+    print(arr6.reshape(5, 3))
+except ValueError as e:
+    print("Error:", e)
+
+
+# Question 7: Display size, shape and ndim
+arr7 = np.array([[10, 20, 30], [40, 50, 60]])
+
+print("\nQuestion 7")
+print("Array:", arr7)
+print("Size:", arr7.size)
+print("Shape:", arr7.shape)
+print("Dimensions:", arr7.ndim)
+
+
+# Question 8: Reshape 15 values into (3, 5)
+arr8 = np.arange(1, 16)
+print("\nQuestion 8")
+print(arr8.reshape(3, 5))
+
+
+# Question 9: Reshape 24 values into (4, 6)
+arr9 = np.arange(1, 25)
+print("\nQuestion 9")
+print(arr9.reshape(4, 6))
+
+
+# Question 10: Two different valid shapes for 30 values
+arr10 = np.arange(1, 31)
+
+print("\nQuestion 10")
+print("Shape (5, 6):")
+print(arr10.reshape(5, 6))
+
+print("Shape (3, 10):")
+print(arr10.reshape(3, 10))
