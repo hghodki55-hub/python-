@@ -1,0 +1,123 @@
+import numpy as np
+
+# Question 1: Combine two 1-D arrays vertically using vstack()
+arr1 = np.array([10, 20, 30])
+arr2 = np.array([40, 50, 60])
+
+print("Question 1")
+result1 = np.vstack((arr1, arr2))
+print(result1)
+
+
+# Question 2: Combine two 1-D arrays horizontally using hstack()
+arr3 = np.array([1, 2, 3])
+arr4 = np.array([4, 5, 6])
+
+print("\nQuestion 2")
+result2 = np.hstack((arr3, arr4))
+print(result2)
+
+
+# Question 3: Combine two (2, 3) arrays using vstack()
+arr5 = np.array([[1, 2, 3],
+                 [4, 5, 6]])
+
+arr6 = np.array([[7, 8, 9],
+                 [10, 11, 12]])
+
+print("\nQuestion 3")
+result3 = np.vstack((arr5, arr6))
+print(result3)
+
+
+# Question 4: Combine two (2, 3) arrays using hstack()
+arr7 = np.array([[1, 2, 3],
+                 [4, 5, 6]])
+
+arr8 = np.array([[7, 8, 9],
+                 [10, 11, 12]])
+
+print("\nQuestion 4")
+result4 = np.hstack((arr7, arr8))
+print(result4)
+
+
+# Question 5: Compare vstack() and hstack() shapes
+arr9 = np.array([[1, 2, 3],
+                 [4, 5, 6]])
+
+arr10 = np.array([[7, 8, 9],
+                  [10, 11, 12]])
+
+print("\nQuestion 5")
+vertical = np.vstack((arr9, arr10))
+horizontal = np.hstack((arr9, arr10))
+
+print("Vstack Result:")
+print(vertical)
+print("Vstack Shape:", vertical.shape)
+
+print("\nHstack Result:")
+print(horizontal)
+print("Hstack Shape:", horizontal.shape)
+
+
+# Question 6: Combine marks of two student groups using vstack()
+group1 = np.array([85, 90, 78, 88])
+group2 = np.array([76, 89, 92, 80])
+
+print("\nQuestion 6")
+all_groups = np.vstack((group1, group2))
+print("Student Marks:")
+print(all_groups)
+
+
+# Question 7: Combine student age and marks using hstack()
+age = np.array([18, 19, 20, 21])
+marks = np.array([85, 90, 78, 88])
+
+print("\nQuestion 7")
+student_data = np.hstack((age, marks))
+print("Student Data:")
+print(student_data)
+
+
+# Question 8: Stack three 1-D arrays vertically
+arr11 = np.array([1, 2, 3])
+arr12 = np.array([4, 5, 6])
+arr13 = np.array([7, 8, 9])
+
+print("\nQuestion 8")
+result8 = np.vstack((arr11, arr12, arr13))
+print(result8)
+
+
+# Question 9: Combine three 1-D arrays horizontally
+arr14 = np.array([10, 20, 30])
+arr15 = np.array([40, 50, 60])
+arr16 = np.array([70, 80, 90])
+
+print("\nQuestion 9")
+result9 = np.hstack((arr14, arr15, arr16))
+print(result9)
+
+
+# Question 10: Structural difference between vstack() and hstack()
+arr17 = np.array([[1, 2],
+                  [3, 4]])
+
+arr18 = np.array([[5, 6],
+                  [7, 8]])
+
+print("\nQuestion 10")
+
+vertical_result = np.vstack((arr17, arr18))
+horizontal_result = np.hstack((arr17, arr18))
+
+print("Vertical Stacking (vstack):")
+print(vertical_result)
+print("Shape:", vertical_result.shape)
+
+print("\nHorizontal Stacking (hstack):")
+print(horizontal_result)
+print("Shape:", horizontal_result.shape)
