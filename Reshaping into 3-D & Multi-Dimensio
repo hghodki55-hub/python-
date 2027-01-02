@@ -1,0 +1,84 @@
+import numpy as np
+
+# Question 1: Create 12 elements and reshape into (2, 2, 3)
+arr1 = np.arange(1, 13)
+print("Question 1")
+print(arr1.reshape(2, 2, 3))
+
+
+# Question 2: Create 24 elements and reshape into (2, 3, 4)
+arr2 = np.arange(1, 25)
+print("\nQuestion 2")
+print(arr2.reshape(2, 3, 4))
+
+
+# Question 3: Create 24 elements and reshape into (4, 3, 2)
+arr3 = np.arange(1, 25)
+print("\nQuestion 3")
+print(arr3.reshape(4, 3, 2))
+
+
+# Question 4: Create 30 elements and reshape into (2, 3, 5)
+arr4 = np.arange(1, 31)
+print("\nQuestion 4")
+print(arr4.reshape(2, 3, 5))
+
+
+# Question 5: Create 18 elements and reshape into (2, 3, 3)
+arr5 = np.arange(1, 19)
+print("\nQuestion 5")
+print(arr5.reshape(2, 3, 3))
+
+
+# Question 6: Create a 2-D array and reshape into (2, 2, 3)
+arr6 = np.array([
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9],
+    [10, 11, 12]
+])
+
+print("\nQuestion 6")
+print(arr6.reshape(2, 2, 3))
+
+
+# Question 7: 2 Classes, 3 Students, 4 Subjects
+arr7 = np.arange(1, 25).reshape(2, 3, 4)
+
+print("\nQuestion 7")
+print(arr7)
+
+
+# Question 8: Display shape and ndim of 3-D array
+arr8 = np.arange(1, 25).reshape(2, 3, 4)
+
+print("\nQuestion 8")
+print("Array:")
+print(arr8)
+print("Shape:", arr8.shape)
+print("Dimensions:", arr8.ndim)
+
+
+# Question 9: Two different valid 3-D shapes
+arr9 = np.arange(1, 25)
+
+print("\nQuestion 9")
+print("Shape (2, 3, 4):")
+print(arr9.reshape(2, 3, 4))
+
+print("Shape (3, 2, 4):")
+print(arr9.reshape(3, 2, 4))
+
+
+# Question 10: Multi-dimensional array
+
+
+arr10 = np.arange(1, 25).reshape(2, 3, 4)
+
+print("\nQuestion 10")
+print("Multi-dimensional Array:")
+print(arr10)
+
+print("Shape:", arr10.shape)
+print("Dimensions:", arr10.ndim)
+print("Total Elements:", arr10.size)
