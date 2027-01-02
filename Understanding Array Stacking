@@ -1,0 +1,117 @@
+import numpy as np
+
+# Question 1: Concatenate two 1-D arrays
+arr1 = np.array([10, 20, 30])
+arr2 = np.array([40, 50, 60])
+
+print("Question 1")
+result1 = np.concatenate((arr1, arr2))
+print(result1)
+
+
+# Question 2: Concatenate [1, 2, 3] and [4, 5, 6]
+arr3 = np.array([1, 2, 3])
+arr4 = np.array([4, 5, 6])
+
+print("\nQuestion 2")
+result2 = np.concatenate((arr3, arr4))
+print(result2)
+
+
+# Question 3: Concatenate three arrays
+arr5 = np.array([10, 20])
+arr6 = np.array([30, 40])
+arr7 = np.array([50, 60])
+
+print("\nQuestion 3")
+result3 = np.concatenate((arr5, arr6, arr7))
+print(result3)
+
+
+# Question 4: Concatenate 2-D arrays along axis=0
+arr8 = np.array([[1, 2, 3],
+                 [4, 5, 6]])
+
+arr9 = np.array([[7, 8, 9],
+                 [10, 11, 12]])
+
+print("\nQuestion 4")
+result4 = np.concatenate((arr8, arr9), axis=0)
+print(result4)
+
+
+# Question 5: Concatenate 2-D arrays along axis=1
+arr10 = np.array([[1, 2, 3],
+                  [4, 5, 6]])
+
+arr11 = np.array([[7, 8, 9],
+                  [10, 11, 12]])
+
+print("\nQuestion 5")
+result5 = np.concatenate((arr10, arr11), axis=1)
+print(result5)
+
+
+# Question 6: axis=0 changes the number of rows
+arr12 = np.array([[1, 2],
+                  [3, 4]])
+
+arr13 = np.array([[5, 6],
+                  [7, 8]])
+
+print("\nQuestion 6")
+result6 = np.concatenate((arr12, arr13), axis=0)
+print(result6)
+print("Original rows:", arr12.shape[0] + arr13.shape[0])
+print("Result shape:", result6.shape)
+
+
+# Question 7: axis=1 changes the number of columns
+arr14 = np.array([[1, 2],
+                  [3, 4]])
+
+arr15 = np.array([[5, 6],
+                  [7, 8]])
+
+print("\nQuestion 7")
+result7 = np.concatenate((arr14, arr15), axis=1)
+print(result7)
+print("Original columns:", arr14.shape[1] + arr15.shape[1])
+print("Result shape:", result7.shape)
+
+
+# Question 8: Incompatible dimensions for axis=0
+arr16 = np.array([[1, 2, 3],
+                  [4, 5, 6]])
+
+arr17 = np.array([[7, 8],
+                  [9, 10]])
+
+print("\nQuestion 8")
+try:
+    result8 = np.concatenate((arr16, arr17), axis=0)
+    print(result8)
+except ValueError as e:
+    print("Error:", e)
+
+
+# Question 9: Concatenate using axis=None
+arr18 = np.array([[1, 2],
+                  [3, 4]])
+
+arr19 = np.array([[5, 6],
+                  [7, 8]])
+
+print("\nQuestion 9")
+result9 = np.concatenate((arr18, arr19), axis=None)
+print(result9)
+
+
+# Question 10: Concatenate three student-mark arrays
+student1 = np.array([85, 90, 78])
+student2 = np.array([88, 92, 80])
+student3 = np.array([76, 89, 95])
+
+print("\nQuestion 10")
+all_marks = np.concatenate((student1, student2, student3))
+print("All Student Marks:", all_marks)
